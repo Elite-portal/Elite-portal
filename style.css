@@ -1,0 +1,40 @@
+body {
+    background-color: #171717;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #D6AD68;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    margin: 12px auto;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    background-color: #D6AD68;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.card {
+    display: none;
+    border: 2px solid #D6AD68;
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 320px;
+    margin: 20px auto;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Elite Company - Guest Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>WELCOME TO ELITE COMPANY</h1>
+    <p>Please register to get your seat.</p>
+
+    <input type="text" id="guestName" placeholder="Enter your full name">
+    <input type="tel" id="guestPhone" placeholder="Enter phone number">
+    <button onclick="registerGuest()">Register</button>
+
+    <div id="card" class="card">
+        <h2>Registration Confirmed</h2>
+        <p>Name: <span id="cardName"></span></p>
+        <p>Phone: <span id="cardPhone"></span></p>
+        <p>Seat: <span id="cardSeat"></span></p>
+        <p>Table: <span id="cardTable"></span></p>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/13.1.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.1.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
